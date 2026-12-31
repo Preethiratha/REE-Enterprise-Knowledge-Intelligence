@@ -1,0 +1,41 @@
+﻿# Python environments
+venv/
+venv.*/
+.env/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Private configuration
+.streamlit/secrets.toml
+
+# User and company data
+documents/
+user_workspaces/
+logs/
+policies/
+
+# Local databases and generated indexes
+*.db
+*.sqlite
+*.sqlite3
+*.faiss
+*.index
+metadata.json
+
+# Backup files
+*.bak
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Internal project backups
+backend/database/backups/
